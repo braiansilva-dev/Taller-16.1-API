@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cotización USD → UYU (Uruguay)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Cotización USD → UYU (Uruguay)</h1>
+
+  <div class="card">
+    <div class="card-ventaCompra">
+      <div><strong>Venta (U$S)</strong>: <span id="venta">—</span></div>
+      <div><strong>Compra (U$S)</strong>: <span id="compra">—</span></div>
+    </div>
+    <div class="act">Última actualización: <span id="fecha">—</span></div>
+    <div class="row">
+      <button id="btnActualizar">Actualizar ahora</button>
+      <div id="estado" class="act">Estado: esperando...</div>
+    </div>
+    <hr />
+
+    <h3>Conversor rápido (UYU → USD)</h3>
+    <div class="row">
+      <label for="pesos">Pesos (UYU)</label>
+      <input id="pesos" type="number" min="0" step="0.01" placeholder="Ej: 1" />
+      <button id="convertirPesosBtn">Convertir</button>
+    </div>
+    <div class="res">
+      Resultado: <strong><span id="resultadoPesos">—</span></strong>
+    </div>
+
+    <h3>Conversor rápido (USD → UYU)</h3>
+    <div class="row">
+      <label for="dolar">Dólar (USD)</label>
+      <input id="dolar" type="number" min="0" step="0.01" placeholder="Ej: 1" />
+      <button id="convertirDolarBtn">Convertir</button>
+    </div>
+    <div class="res">
+      Resultado: <strong><span id="resultadoDolar">—</span></strong>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
